@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://7medhat7.github.io/Ahmed-Medhat/sitemap.xml
