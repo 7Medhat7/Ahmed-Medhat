@@ -7,10 +7,14 @@
   var nav = document.getElementById("nav");
 
   if (toggle && nav) {
+    var navLabel = function (open) {
+      return (window.AM_UI && window.AM_UI.navLabel && window.AM_UI.navLabel(open)) || (open ? "Close menu" : "Open menu");
+    };
+
     var closeNav = function () {
       nav.classList.remove("is-open");
       toggle.setAttribute("aria-expanded", "false");
-      toggle.setAttribute("aria-label", "Open menu");
+      toggle.setAttribute("aria-label", navLabel(false));
     };
 
     toggle.addEventListener("click", function () {
@@ -20,7 +24,7 @@
       } else {
         nav.classList.add("is-open");
         toggle.setAttribute("aria-expanded", "true");
-        toggle.setAttribute("aria-label", "Close menu");
+        toggle.setAttribute("aria-label", navLabel(true));
       }
     });
 
