@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,6 +7,7 @@
 <meta name="description" content="Ahmed Medhat is a technical office engineer in Egypt working on shop drawings, quantity take-offs, payment certification and drawing coordination, with project controls in Primavera P6 and BIM in Revit.">
 <meta name="author" content="Ahmed Medhat">
 <meta name="theme-color" content="#0E1A21">
+<meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://7medhat7.github.io/Ahmed-Medhat/">
 
 <meta property="og:type" content="profile">
@@ -26,6 +27,24 @@
 <link rel="apple-touch-icon" href="assets/favicon.svg">
 <link rel="preload" href="assets/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/inter-600.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+  /* set language and theme before first paint, so nothing flashes */
+  (function () {
+    try {
+      var lang = localStorage.getItem("am-lang");
+      if (lang !== "ar" && lang !== "es") lang = "en";
+      var theme = localStorage.getItem("am-theme");
+      if (theme !== "dark" && theme !== "light") {
+        theme = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+      var d = document.documentElement;
+      d.lang = lang;
+      if (lang === "ar") d.dir = "rtl";
+      d.setAttribute("data-lang", lang);
+      d.setAttribute("data-theme", theme);
+    } catch (e) {}
+  })();
+</script>
 <link rel="stylesheet" href="assets/styles.css">
 
 <script type="application/ld+json">
@@ -99,6 +118,16 @@
     </nav>
 
     <div class="header-actions">
+      <div class="prefs" role="group" aria-label="Display options">
+        <div class="lang-switch" role="group" aria-label="Language" data-i18n-skip>
+          <button type="button" class="seg-btn is-active" data-lang="en" lang="en" aria-pressed="true" aria-label="English">EN</button>
+          <button type="button" class="seg-btn" data-lang="ar" lang="ar" aria-pressed="false" aria-label="العربية">AR</button>
+          <button type="button" class="seg-btn" data-lang="es" lang="es" aria-pressed="false" aria-label="Español">ES</button>
+        </div>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false" aria-label="Dark theme">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
+        </button>
+      </div>
       <a class="btn btn-primary btn-sm" href="assets/Ahmed-Medhat-CV.pdf" download>
         <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16"/></svg>
         <span class="btn-label">Download CV</span>
@@ -109,6 +138,8 @@
     </div>
   </div>
 </header>
+
+<p class="visually-hidden" role="status" aria-live="polite" id="prefs-status"></p>
 
 <main id="main">
 
@@ -703,6 +734,8 @@
   </div>
 </footer>
 
+<script src="assets/i18n.js" defer></script>
+<script src="assets/prefs.js" defer></script>
 <script src="assets/script.js" defer></script>
 </body>
 </html>
