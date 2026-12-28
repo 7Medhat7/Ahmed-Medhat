@@ -32,7 +32,7 @@
   (function () {
     try {
       var lang = localStorage.getItem("am-lang");
-      if (lang !== "ar" && lang !== "es") lang = "en";
+      if (lang !== "ar" && lang !== "es" && lang !== "fr") lang = "en";
       var theme = localStorage.getItem("am-theme");
       if (theme !== "dark" && theme !== "light") {
         theme = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
@@ -123,6 +123,7 @@
           <button type="button" class="seg-btn is-active" data-lang="en" lang="en" aria-pressed="true" aria-label="English">EN</button>
           <button type="button" class="seg-btn" data-lang="ar" lang="ar" aria-pressed="false" aria-label="العربية">AR</button>
           <button type="button" class="seg-btn" data-lang="es" lang="es" aria-pressed="false" aria-label="Español">ES</button>
+          <button type="button" class="seg-btn" data-lang="fr" lang="fr" aria-pressed="false" aria-label="Français">FR</button>
         </div>
         <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false" aria-label="Dark theme">
           <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
@@ -147,7 +148,6 @@
     <div class="hero-grid-bg" aria-hidden="true"></div>
     <div class="wrap hero-inner">
       <div class="hero-copy">
-        <p class="eyebrow eyebrow-light"><span class="dot" aria-hidden="true"></span>El Mahalla El Kubra, Egypt &middot; Military service completed</p>
         <h1>Ahmed<br>Medhat</h1>
         <p class="hero-title">Technical Office Engineer</p>
         <p class="hero-lead">I work on live construction projects: shop drawings, quantity take-offs and payment certification, with project controls in Primavera P6 and BIM in Revit behind every number.</p>
@@ -307,6 +307,79 @@
             <li>Structural detailing</li>
           </ul>
         </article>
+      </div>
+
+      <div class="freelance" id="freelance">
+        <div class="freelance-head">
+          <p class="eyebrow">Freelance</p>
+          <h3>I take freelance work</h3>
+          <p class="freelance-lead">Individual jobs or a full package. Tap a service and WhatsApp opens with a message asking whether it is available right now.</p>
+        </div>
+        <ul class="freelance-list">
+          <li>
+            <a class="freelance-link" href="https://wa.me/201095184355?text=Hello%20Ahmed%2C%20is%20quantity%20surveying%20available%20at%20the%20moment%3F" target="_blank" rel="noopener" data-wa="svc-quantity-survey">
+              <svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.6 11.7a8.6 8.6 0 0 1-12.7 7.6L3.4 20.6l1.3-4.4a8.6 8.6 0 1 1 15.9-4.5Z"/><path d="M8.4 8.2h1.3l.8 1.9-1 1a5.4 5.4 0 0 0 2.4 2.4l1-1 1.9.8v1.3a1.1 1.1 0 0 1-1.2 1.1c-3.3-.3-5.9-2.9-6.2-6.2a1.1 1.1 0 0 1 1-1.3Z"/></svg>
+              <span class="freelance-label">Quantity survey</span>
+              <span class="visually-hidden">Ask about this service on WhatsApp</span>
+            </a>
+          </li>
+          <li>
+            <a class="freelance-link" href="https://wa.me/201095184355?text=Hello%20Ahmed%2C%20is%20preparing%20extracts%20%28contractor%20and%20owner%29%20available%20at%20the%20moment%3F" target="_blank" rel="noopener" data-wa="svc-extracts">
+              <svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.6 11.7a8.6 8.6 0 0 1-12.7 7.6L3.4 20.6l1.3-4.4a8.6 8.6 0 1 1 15.9-4.5Z"/><path d="M8.4 8.2h1.3l.8 1.9-1 1a5.4 5.4 0 0 0 2.4 2.4l1-1 1.9.8v1.3a1.1 1.1 0 0 1-1.2 1.1c-3.3-.3-5.9-2.9-6.2-6.2a1.1 1.1 0 0 1 1-1.3Z"/></svg>
+              <span class="freelance-label">Preparing extracts (contractor and owner)</span>
+              <span class="visually-hidden">Ask about this service on WhatsApp</span>
+            </a>
+          </li>
+          <li>
+            <a class="freelance-link" href="https://wa.me/201095184355?text=Hello%20Ahmed%2C%20is%20preparing%20shop%20drawings%20and%20as-built%20available%20at%20the%20moment%3F" target="_blank" rel="noopener" data-wa="svc-shop-drawings">
+              <svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.6 11.7a8.6 8.6 0 0 1-12.7 7.6L3.4 20.6l1.3-4.4a8.6 8.6 0 1 1 15.9-4.5Z"/><path d="M8.4 8.2h1.3l.8 1.9-1 1a5.4 5.4 0 0 0 2.4 2.4l1-1 1.9.8v1.3a1.1 1.1 0 0 1-1.2 1.1c-3.3-.3-5.9-2.9-6.2-6.2a1.1 1.1 0 0 1 1-1.3Z"/></svg>
+              <span class="freelance-label">Preparing shop drawings and as-built</span>
+              <span class="visually-hidden">Ask about this service on WhatsApp</span>
+            </a>
+          </li>
+          <li>
+            <a class="freelance-link" href="https://wa.me/201095184355?text=Hello%20Ahmed%2C%20is%20preparing%20engineering%20contracts%20available%20at%20the%20moment%3F" target="_blank" rel="noopener" data-wa="svc-contracts">
+              <svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.6 11.7a8.6 8.6 0 0 1-12.7 7.6L3.4 20.6l1.3-4.4a8.6 8.6 0 1 1 15.9-4.5Z"/><path d="M8.4 8.2h1.3l.8 1.9-1 1a5.4 5.4 0 0 0 2.4 2.4l1-1 1.9.8v1.3a1.1 1.1 0 0 1-1.2 1.1c-3.3-.3-5.9-2.9-6.2-6.2a1.1 1.1 0 0 1 1-1.3Z"/></svg>
+              <span class="freelance-label">Preparing engineering contracts</span>
+              <span class="visually-hidden">Ask about this service on WhatsApp</span>
+            </a>
+          </li>
+          <li>
+            <a class="freelance-link" href="https://wa.me/201095184355?text=Hello%20Ahmed%2C%20is%20cost%20estimation%20available%20at%20the%20moment%3F" target="_blank" rel="noopener" data-wa="svc-cost-estimation">
+              <svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.6 11.7a8.6 8.6 0 0 1-12.7 7.6L3.4 20.6l1.3-4.4a8.6 8.6 0 1 1 15.9-4.5Z"/><path d="M8.4 8.2h1.3l.8 1.9-1 1a5.4 5.4 0 0 0 2.4 2.4l1-1 1.9.8v1.3a1.1 1.1 0 0 1-1.2 1.1c-3.3-.3-5.9-2.9-6.2-6.2a1.1 1.1 0 0 1 1-1.3Z"/></svg>
+              <span class="freelance-label">Cost estimation</span>
+              <span class="visually-hidden">Ask about this service on WhatsApp</span>
+            </a>
+          </li>
+          <li>
+            <a class="freelance-link" href="https://wa.me/201095184355?text=Hello%20Ahmed%2C%20is%20cost%20control%20available%20at%20the%20moment%3F" target="_blank" rel="noopener" data-wa="svc-cost-control">
+              <svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.6 11.7a8.6 8.6 0 0 1-12.7 7.6L3.4 20.6l1.3-4.4a8.6 8.6 0 1 1 15.9-4.5Z"/><path d="M8.4 8.2h1.3l.8 1.9-1 1a5.4 5.4 0 0 0 2.4 2.4l1-1 1.9.8v1.3a1.1 1.1 0 0 1-1.2 1.1c-3.3-.3-5.9-2.9-6.2-6.2a1.1 1.1 0 0 1 1-1.3Z"/></svg>
+              <span class="freelance-label">Cost control</span>
+              <span class="visually-hidden">Ask about this service on WhatsApp</span>
+            </a>
+          </li>
+          <li>
+            <a class="freelance-link" href="https://wa.me/201095184355?text=Hello%20Ahmed%2C%20is%20planning%20of%20project%20and%20follow-up%20available%20at%20the%20moment%3F" target="_blank" rel="noopener" data-wa="svc-planning">
+              <svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.6 11.7a8.6 8.6 0 0 1-12.7 7.6L3.4 20.6l1.3-4.4a8.6 8.6 0 1 1 15.9-4.5Z"/><path d="M8.4 8.2h1.3l.8 1.9-1 1a5.4 5.4 0 0 0 2.4 2.4l1-1 1.9.8v1.3a1.1 1.1 0 0 1-1.2 1.1c-3.3-.3-5.9-2.9-6.2-6.2a1.1 1.1 0 0 1 1-1.3Z"/></svg>
+              <span class="freelance-label">Planning of project and follow-up</span>
+              <span class="visually-hidden">Ask about this service on WhatsApp</span>
+            </a>
+          </li>
+          <li>
+            <a class="freelance-link" href="https://wa.me/201095184355?text=Hello%20Ahmed%2C%20is%20risk%20management%20available%20at%20the%20moment%3F" target="_blank" rel="noopener" data-wa="svc-risk">
+              <svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.6 11.7a8.6 8.6 0 0 1-12.7 7.6L3.4 20.6l1.3-4.4a8.6 8.6 0 1 1 15.9-4.5Z"/><path d="M8.4 8.2h1.3l.8 1.9-1 1a5.4 5.4 0 0 0 2.4 2.4l1-1 1.9.8v1.3a1.1 1.1 0 0 1-1.2 1.1c-3.3-.3-5.9-2.9-6.2-6.2a1.1 1.1 0 0 1 1-1.3Z"/></svg>
+              <span class="freelance-label">Risk management</span>
+              <span class="visually-hidden">Ask about this service on WhatsApp</span>
+            </a>
+          </li>
+          <li>
+            <a class="freelance-link" href="https://wa.me/201095184355?text=Hello%20Ahmed%2C%20is%20coordination%20and%20modelling%20by%20Revit%20available%20at%20the%20moment%3F" target="_blank" rel="noopener" data-wa="svc-revit">
+              <svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.6 11.7a8.6 8.6 0 0 1-12.7 7.6L3.4 20.6l1.3-4.4a8.6 8.6 0 1 1 15.9-4.5Z"/><path d="M8.4 8.2h1.3l.8 1.9-1 1a5.4 5.4 0 0 0 2.4 2.4l1-1 1.9.8v1.3a1.1 1.1 0 0 1-1.2 1.1c-3.3-.3-5.9-2.9-6.2-6.2a1.1 1.1 0 0 1 1-1.3Z"/></svg>
+              <span class="freelance-label">Coordination and modelling by Revit</span>
+              <span class="visually-hidden">Ask about this service on WhatsApp</span>
+            </a>
+          </li>
+        </ul>
       </div>
     </div>
   </section>
