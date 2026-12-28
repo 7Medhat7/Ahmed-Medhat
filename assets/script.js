@@ -46,7 +46,7 @@
 
   /* reveal on scroll */
   var revealTargets = document.querySelectorAll(
-    ".section-head, .about-grid > *, .tl-item, .project-card, .skill-group, .course-list li, .edu-card, .stats-grid .stat, .contact-inner > *"
+    ".section-head, .about-grid > *, .tl-item, .project-card, .service-card, .skill-group, .course-list li, .edu-card, .stats-grid .stat, .contact-inner > *"
   );
 
   if (!reduceMotion && "IntersectionObserver" in window) {
