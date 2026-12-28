@@ -264,6 +264,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .brand-text { display: grid; line-height: 1.2; }
 .brand-name { font-weight: 600; font-size: .98rem; color: var(--ink); letter-spacing: -.01em; }
 .brand-role {
+  white-space: nowrap;
   font-family: var(--mono);
   font-size: .62rem;
   letter-spacing: .12em;
@@ -277,7 +278,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   gap: 1.35rem;
 }
 
-.nav a {
+.nav a { white-space: nowrap;
   position: relative;
   text-decoration: none;
   font-size: .88rem;
@@ -908,6 +909,66 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 }
 .service-card .tags { margin-top: auto; }
 
+/* ---------- freelance services ---------- */
+
+.freelance {
+  margin-top: var(--space-block);
+  padding-top: var(--space-block);
+  border-top: 1px solid var(--line);
+}
+
+.freelance-head { max-width: var(--measure); }
+.freelance-head .eyebrow { margin-bottom: var(--space-2); }
+.freelance-head h3 {
+  font-size: var(--text-2xl);
+  line-height: 1.15;
+  margin: 0 0 var(--space-2);
+}
+.freelance-lead {
+  margin: 0;
+  color: var(--text-2);
+  font-size: var(--text-sm);
+  line-height: 1.62;
+  max-width: 58ch;
+}
+
+.freelance-list {
+  list-style: none;
+  margin: var(--space-5) 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-2);
+}
+
+.freelance-link {
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+  height: 100%;
+  padding: .7rem .85rem;
+  border: 1px solid var(--line-soft);
+  border-radius: 10px;
+  background: var(--white);
+  color: var(--text);
+  font-size: var(--text-sm);
+  line-height: 1.4;
+  text-decoration: none;
+  transition: border-color var(--dur-mid) var(--ease), color var(--dur-mid) var(--ease), transform var(--dur-mid) var(--ease);
+}
+.freelance-link:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-1px); }
+.freelance-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-color: var(--accent); }
+.wa-ico { flex: 0 0 auto; width: 1.05em; height: 1.05em; color: var(--accent); fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.freelance-link:hover .wa-ico { color: currentColor; }
+.freelance-label { min-width: 0; }
+
+@media (max-width: 900px) {
+  .freelance-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  .freelance-list { grid-template-columns: 1fr; }
+}
+
 /* ---------- courses ---------- */
 
 .course-list { border-top: 1px solid var(--line); }
@@ -1064,7 +1125,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 /* the header row runs out of room before the page layout does, so the
    menu collapses on its own, earlier, and the panel is the same one used
    at phone widths */
-@media (max-width: 1080px) {
+@media (max-width: 1140px) {
   .nav-toggle { display: grid; place-items: center; }
   .nav {
     position: absolute;
@@ -1200,6 +1261,14 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   }
   .project-card h3, .service-card h3, .edu-card h3 { font-size: 10pt; margin-bottom: .5mm; }
   .project-num, .service-num { margin-bottom: .8mm; font-size: 6.5pt; }
+  .freelance { margin-top: 3mm; padding-top: 2.5mm; border-top: .4pt solid #c4c4c4; }
+  .freelance-list li { break-inside: avoid; }
+  .freelance-head { break-inside: avoid; break-after: avoid; }
+  .freelance-head h3 { font-size: 10.5pt; margin-bottom: .8mm; }
+  .freelance-lead { font-size: 8.6pt; max-width: none; }
+  .freelance-list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 6mm; margin-top: 2mm; }
+  .freelance-link { border: 0; background: none; padding: 0; font-size: 8.8pt; color: #111; }
+  .wa-ico { display: none; }
   .project-meta { font-size: 7pt; margin-bottom: 1mm; }
 
   .bullets li, .skill-list li, .tl-body li { font-size: 8.8pt; break-inside: avoid; }
@@ -1245,6 +1314,10 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 
   a { color: #000; text-decoration: none; }
   ul, ol { break-inside: avoid; }
+  /* the timeline is a long list: let it flow across pages, each entry stays whole */
+  .timeline { break-inside: auto; }
+  .tl-item { break-inside: avoid; }
+
 }
 
 /* =========================================================
@@ -1406,6 +1479,7 @@ html[dir="rtl"] .section-tech::before { mask-image: radial-gradient(62% 52% at 6
 html[dir="rtl"] .ico-out { transform: scaleX(-1); }
 html[dir="rtl"] .brand { text-align: right; }
 html[dir="rtl"] .skip-link { left: auto; right: 1rem; }
+html[dir="rtl"] .freelance-link { text-align: right; }
 
 /* ---------- dark theme ---------- */
 

@@ -1,11 +1,11 @@
 /* Ahmed Medhat, language and theme preference handling.
    The text lives in English in the HTML; this file swaps it for the
-   Arabic or Spanish strings in i18n.js and keeps the choice. */
+   Arabic, Spanish or French strings in i18n.js and keeps the choice. */
 (function () {
   "use strict";
 
   var DATA = window.AM_I18N || { strings: {}, attrs: {}, ui: {}, meta: {} };
-  var LANGS = ["en", "ar", "es"];
+  var LANGS = ["en", "ar", "es", "fr"];
   var root = document.documentElement;
   var store = {
     get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
@@ -50,6 +50,17 @@
     entry.node.nodeValue = m[1] + value + m[3];
   }
 
+  /* WhatsApp service links carry a prefilled message in the reader's language */
+  function updateWa(lang) {
+    var pack = (DATA.wa && (DATA.wa[lang] || DATA.wa.en)) || null;
+    if (!pack) return;
+    Array.prototype.forEach.call(document.querySelectorAll("[data-wa]"), function (a) {
+      var msg = pack[a.getAttribute("data-wa")];
+      if (!msg) return;
+      a.setAttribute("href", "https://wa.me/201095184355?text=" + encodeURIComponent(msg));
+    });
+  }
+
   function langPack(lang) { return lang === "en" ? null : DATA.strings[lang] || null; }
   function attrPack(lang) { return lang === "en" ? null : DATA.attrs[lang] || null; }
 
@@ -71,6 +82,8 @@
       var out = attrs ? attrs[norm(entry.en)] : null;
       entry.el.setAttribute(entry.attr, out || entry.en);
     });
+
+    updateWa(lang);
 
     var meta = DATA.meta[lang];
     document.title = meta && meta.title ? meta.title : enTitle;
