@@ -436,6 +436,21 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   margin: 0 0 1.15rem;
 }
 
+.hero h1 .hero-surname { display: block; }
+
+.hero-name-ar {
+  font-family: "Noto Sans Arabic", "Inter", system-ui, sans-serif;
+  font-size: clamp(1.1rem, .92rem + .7vw, 1.5rem);
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: 0;
+  text-align: left;
+  color: #cfd8db;
+  margin: -.5rem 0 1.1rem;
+}
+
+html[lang="ar"] .hero-name-ar { display: none; }
+
 .hero-title {
   margin: 0 0 1.35rem;
   font-family: var(--mono);
