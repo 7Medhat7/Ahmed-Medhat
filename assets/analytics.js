@@ -3,5 +3,5 @@
    Fill in the measurement id from your own account to switch it on. */
 window.AM_ANALYTICS = {
   ga4: "G-X34TGGP31G",
-  clarity: ""
+  clarity: "101xuhge6ny"
 };
