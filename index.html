@@ -1,5 +1,8 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en" data-theme="light"
+      data-theme-dark="Dark theme" data-theme-light="Light theme"
+      data-msg-theme-dark="Dark theme on" data-msg-theme-light="Light theme on"
+      data-msg-open="Open menu" data-msg-close="Close menu">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -10,10 +13,20 @@
 <meta name="theme-color" content="#0E1A21">
 <meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://7medhat7.github.io/Ahmed-Medhat/">
+<link rel="alternate" hreflang="en" href="https://7medhat7.github.io/Ahmed-Medhat/">
+<link rel="alternate" hreflang="ar" href="https://7medhat7.github.io/Ahmed-Medhat/ar/">
+<link rel="alternate" hreflang="es" href="https://7medhat7.github.io/Ahmed-Medhat/es/">
+<link rel="alternate" hreflang="fr" href="https://7medhat7.github.io/Ahmed-Medhat/fr/">
+<link rel="alternate" hreflang="x-default" href="https://7medhat7.github.io/Ahmed-Medhat/">
+<link rel="alternate" hreflang="en" href="https://7medhat7.github.io/Ahmed-Medhat/">
+<link rel="alternate" hreflang="ar" href="https://7medhat7.github.io/Ahmed-Medhat/ar/">
+<link rel="alternate" hreflang="es" href="https://7medhat7.github.io/Ahmed-Medhat/es/">
+<link rel="alternate" hreflang="fr" href="https://7medhat7.github.io/Ahmed-Medhat/fr/">
+<link rel="alternate" hreflang="x-default" href="https://7medhat7.github.io/Ahmed-Medhat/">
 
 <meta property="og:type" content="profile">
-<meta property="og:title" content="Ahmed Medhat | Technical Office Engineer, BIM &amp; Project Controls">
-<meta property="og:description" content="Technical office engineer in Egypt: shop drawings, quantity take-offs, payment certification, drawing coordination, Primavera P6 and Revit.">
+<meta property="og:title" content="Ahmed Medhat (أحمد مدحت) | Technical Office Engineer, BIM &amp; Project Controls">
+<meta property="og:description" content="Ahmed Medhat (أحمد مدحت) is a technical office engineer in Egypt working on shop drawings, quantity take-offs, payment certification and drawing coordination, with project controls in Primavera P6 and BIM in Revit.">
 <meta property="og:url" content="https://7medhat7.github.io/Ahmed-Medhat/">
 <meta property="og:image" content="https://7medhat7.github.io/Ahmed-Medhat/assets/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -24,8 +37,8 @@
 <meta property="og:locale:alternate" content="fr_FR">
 <meta property="og:site_name" content="Ahmed Medhat">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Ahmed Medhat | Technical Office Engineer, BIM &amp; Project Controls">
-<meta name="twitter:description" content="Technical office engineer in Egypt: shop drawings, quantity take-offs, payment certification, drawing coordination, Primavera P6 and Revit.">
+<meta name="twitter:title" content="Ahmed Medhat (أحمد مدحت) | Technical Office Engineer, BIM &amp; Project Controls">
+<meta name="twitter:description" content="Ahmed Medhat (أحمد مدحت) is a technical office engineer in Egypt working on shop drawings, quantity take-offs, payment certification and drawing coordination, with project controls in Primavera P6 and BIM in Revit.">
 <meta name="twitter:image" content="https://7medhat7.github.io/Ahmed-Medhat/assets/og-image.png">
 
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -33,20 +46,28 @@
 <link rel="preload" href="assets/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/inter-600.woff2" as="font" type="font/woff2" crossorigin>
 <script>
-  /* set language and theme before first paint, so nothing flashes */
+  /* Google Consent Mode v2, denied before anything else can run */
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  gtag("consent", "default", {
+    ad_storage: "denied",
+    ad_user_data: "denied",
+    ad_personalization: "denied",
+    analytics_storage: "denied",
+    functionality_storage: "granted",
+    security_storage: "granted",
+    wait_for_update: 500
+  });
+</script>
+<script>
+  /* theme before first paint, so nothing flashes */
   (function () {
     try {
-      var lang = localStorage.getItem("am-lang");
-      if (lang !== "ar" && lang !== "es" && lang !== "fr") lang = "en";
       var theme = localStorage.getItem("am-theme");
       if (theme !== "dark" && theme !== "light") {
         theme = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
       }
-      var d = document.documentElement;
-      d.lang = lang;
-      if (lang === "ar") d.dir = "rtl";
-      d.setAttribute("data-lang", lang);
-      d.setAttribute("data-theme", theme);
+      document.documentElement.setAttribute("data-theme", theme);
     } catch (e) {}
   })();
 </script>
@@ -63,13 +84,10 @@
       "name": "Ahmed Medhat, Technical Office Engineer",
       "description": "Profile page of Ahmed Medhat, a technical office engineer working on construction projects from El Mahalla El Kubra, Egypt.",
       "inLanguage": [
-        "en",
-        "ar",
-        "es",
-        "fr"
+        "en"
       ],
       "dateCreated": "2026-12-28",
-      "dateModified": "2026-12-30",
+      "dateModified": "2027-01-01",
       "isPartOf": {
         "@id": "https://7medhat7.github.io/Ahmed-Medhat/#website"
       },
@@ -184,12 +202,12 @@
 
     <div class="header-actions">
       <div class="prefs" role="group" aria-label="Display options">
-        <div class="lang-switch" role="group" aria-label="Language" data-i18n-skip>
-          <button type="button" class="seg-btn is-active" data-lang="en" lang="en" aria-pressed="true" aria-label="English">EN</button>
-          <button type="button" class="seg-btn" data-lang="ar" lang="ar" aria-pressed="false" aria-label="العربية">AR</button>
-          <button type="button" class="seg-btn" data-lang="es" lang="es" aria-pressed="false" aria-label="Español">ES</button>
-          <button type="button" class="seg-btn" data-lang="fr" lang="fr" aria-pressed="false" aria-label="Français">FR</button>
-        </div>
+        <nav class="lang-switch" aria-label="Language">
+        <a class="seg-btn is-active" aria-current="page" href="./" hreflang="en" lang="en">EN</a>
+        <a class="seg-btn" href="ar/" hreflang="ar" lang="ar">AR</a>
+        <a class="seg-btn" href="es/" hreflang="es" lang="es">ES</a>
+        <a class="seg-btn" href="fr/" hreflang="fr" lang="fr">FR</a>
+      </nav>
         <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false" aria-label="Dark theme">
           <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
         </button>
@@ -868,11 +886,67 @@
 <footer class="site-footer">
   <div class="wrap footer-inner">
     <p class="footer-name">Ahmed Medhat <span aria-hidden="true">&middot;</span> Technical Office Engineer</p>
-    <p class="footer-note">&copy; <span id="year">2026</span> Ahmed Medhat. All rights reserved.</p>
+    <p class="footer-note">&copy; <span id="year">2027</span> Ahmed Medhat. All rights reserved.</p>
+    <p class="footer-legal"><a href="privacy/">Privacy and cookies</a> <span aria-hidden="true">&middot;</span> <button type="button" class="link-btn" data-consent-open>Cookie settings</button></p>
   </div>
 </footer>
 
-<script src="assets/i18n.js" defer></script>
+
+<div class="cookie-bar" id="cookie-bar" role="region" aria-label="Cookie notice" data-msg-saved="Saved. You can change this any time from the footer." hidden>
+  <div class="cookie-inner">
+    <p class="cookie-text"><strong>Cookies on this site.</strong> It keeps your language and theme on your device. With your permission it can also use Google Analytics and Microsoft Clarity to see which parts of the page people read. Nothing optional loads until you choose.</p>
+    <div class="cookie-actions">
+      <button type="button" class="btn btn-primary btn-sm" data-consent="all">Accept all</button>
+      <button type="button" class="btn btn-ghost btn-sm" data-consent="reject">Reject optional</button>
+      <button type="button" class="btn btn-ghost btn-sm" data-consent="custom">Customise</button>
+    </div>
+  </div>
+</div>
+
+<div class="cookie-bar" id="cookie-notice" role="region" aria-label="Analytics notice" data-msg-saved="Analytics is on. You can turn it off from the footer at any time." hidden>
+  <div class="cookie-inner">
+    <p class="cookie-text"><strong>Analytics on this site.</strong> It keeps your language and theme on your device, and uses Google Analytics and Microsoft Clarity to see which parts of the page people read. You can turn analytics off at any time.</p>
+    <div class="cookie-actions">
+      <button type="button" class="btn btn-primary btn-sm" data-consent="ack">Got it</button>
+      <button type="button" class="btn btn-ghost btn-sm" data-consent-open>Turn analytics off</button>
+    </div>
+  </div>
+</div>
+
+<dialog class="cookie-prefs" id="cookie-prefs" aria-labelledby="cookie-prefs-title">
+  <div class="cookie-prefs-inner">
+    <h2 id="cookie-prefs-title">Cookie settings</h2>
+    <p class="cookie-prefs-lead">Choose what this site may use. Nothing optional runs before you say yes.</p>
+    <div class="cookie-row">
+      <div class="cookie-row-main">
+        <p class="cookie-row-title">Strictly necessary</p>
+        <p class="cookie-row-note">Your language and theme choice, and this answer. Always on, because the site cannot work without them.</p>
+      </div>
+      <span class="cookie-fixed">Always on</span>
+    </div>
+    <div class="cookie-row">
+      <div class="cookie-row-main">
+        <p class="cookie-row-title">Analytics</p>
+        <p class="cookie-row-note">Google Analytics and Microsoft Clarity, only if they are configured. Off unless you switch them on.</p>
+      </div>
+      <label class="cookie-switch">
+        <input type="checkbox" id="consent-analytics">
+        <span class="cookie-switch-ui" aria-hidden="true"></span>
+        <span class="visually-hidden">Analytics</span>
+      </label>
+    </div>
+    <div class="cookie-prefs-actions">
+      <button type="button" class="btn btn-primary btn-sm" data-consent="save">Save choices</button>
+      <button type="button" class="btn btn-ghost btn-sm" data-consent="all">Accept all</button>
+      <button type="button" class="btn btn-ghost btn-sm" data-consent="reject">Reject optional</button>
+    </div>
+    <p class="cookie-note"><a href="privacy/">Privacy and cookie details</a></p>
+  </div>
+</dialog>
+<p class="visually-hidden" role="status" aria-live="polite" id="cookie-status"></p>
+
+<script src="assets/analytics.js" defer></script>
+<script src="assets/consent.js" defer></script>
 <script src="assets/prefs.js" defer></script>
 <script src="assets/script.js" defer></script>
 </body>
