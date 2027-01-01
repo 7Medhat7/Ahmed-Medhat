@@ -113,7 +113,7 @@ def rewrite_paths(doc, page):
 def set_meta(doc, lang, page_kind, page):
     meta = I18N["meta"][lang] if lang != "en" else None
     if page_kind == "home":
-        title = meta["title"] if meta else "Ahmed Medhat | Technical Office Engineer in Egypt"
+        title = meta["title"] if meta else "AHMED MEDHAT | Official Website"
         desc = meta["description"] if meta else "Technical office engineer in El Mahalla El Kubra, Egypt: shop drawings, quantity take-offs, contracts and Primavera P6 planning. CV and freelance work."
     else:
         legal = LEGAL[lang]
@@ -235,7 +235,7 @@ def build_privacy(lang, master_head):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>%(title)s</title>
 <meta name="description" content="%(desc)s">
-<meta name="robots" content="index, follow">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 %(hreflang)s
 <meta property="og:type" content="website">
 <meta property="og:title" content="%(title)s">
@@ -243,7 +243,11 @@ def build_privacy(lang, master_head):
 <meta property="og:url" content="%(canonical)s">
 <meta property="og:image" content="%(site)sassets/og-image.png">
 <meta property="og:locale" content="%(locale)s">
-<meta name="theme-color" content="#0E1A21">
+<meta property="og:site_name" content="AHMED MEDHAT">
+<meta name="theme-color" content="#0A1024">
+<meta name="application-name" content="AHMED MEDHAT">
+<meta name="apple-mobile-web-app-title" content="AHMED MEDHAT">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="%(assets)sassets/favicon.ico" sizes="any">
 <link rel="icon" href="%(assets)sassets/favicon.svg" type="image/svg+xml">
@@ -254,7 +258,7 @@ def build_privacy(lang, master_head):
 <link rel="apple-touch-icon" sizes="180x180" href="%(assets)sassets/apple-touch-icon.png">
 <link rel="manifest" href="%(assets)sassets/site.webmanifest">
 <link rel="preload" href="%(assets)sassets/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="%(assets)sassets/styles.css">
+<link rel="stylesheet" href="%(assets)sassets/styles.css?v=2">
 <script>
   /* theme before first paint, so nothing flashes */
   (function () {
