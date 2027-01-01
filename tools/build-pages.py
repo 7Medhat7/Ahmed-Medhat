@@ -91,11 +91,13 @@ def lang_nav(current, page_kind):
         out.append('        <a class="seg-btn%s" href="%s" hreflang="%s" lang="%s">%s</a>' % (active, href, lang, lang, label))
     return "\n".join(out)
 
-def head_block(lang, page_kind, title, desc):
+def head_block(lang, page_kind, title, desc, alternates=True):
     canonical = pub(lang, "index.html" if page_kind == "home" else "privacy/index.html")
     lines = [
         '<link rel="canonical" href="%s">' % canonical,
     ]
+    if not alternates:
+        return lines[0]
     for alt in LANGS:
         lines.append('<link rel="alternate" hreflang="%s" href="%s">' % (alt, pub(alt, "index.html" if page_kind == "home" else "privacy/index.html")))
     lines.append('<link rel="alternate" hreflang="x-default" href="%s">' % SITE)
@@ -124,7 +126,10 @@ def set_meta(doc, lang, page_kind, page):
     doc = re.sub(r'(<meta name="twitter:description" content=")[^"]*(">)', lambda m: m.group(1) + desc + m.group(2), doc)
     locale = {"en": "en_US", "ar": "ar_AR", "es": "es_ES", "fr": "fr_FR"}[lang]
     doc = re.sub(r'(<meta property="og:locale" content=")[^"]*(">)', lambda m: m.group(1) + locale + m.group(2), doc)
-    doc = re.sub(r'<link rel="canonical"[^>]*>', head_block(lang, page_kind, title, desc), doc)
+    # the home template already contains the five hreflang alternates, so only
+    # the canonical line is injected here to avoid emitting them twice
+    doc = re.sub(r'<link rel="canonical"[^>]*>',
+                 head_block(lang, page_kind, title, desc, alternates=(page_kind != "home")), doc)
     doc = re.sub(r'(<meta property="og:url" content=")[^"]*(">)',
                  lambda m: m.group(1) + pub(lang, "index.html" if page_kind == "home" else "privacy/index.html") + m.group(2), doc)
     return doc
@@ -179,6 +184,25 @@ def fix_jsonld(doc, lang, page):
         return '<script type="application/ld+json">\n' + json.dumps(data, ensure_ascii=False, indent=2) + "\n</script>"
     return re.sub(r'<script type="application/ld\+json">(.*?)</script>', repl, doc, flags=re.S)
 
+HERO_CTA = {
+    "en": "See what each service includes",
+    "ar": "شوف كل خدمة بالتفصيل",
+}
+
+def add_hero_cta(doc, lang, page):
+    """The ghost button under the freelance list. Only the English and Arabic
+    home pages carry it: there are no es/fr service pages to link to."""
+    text = HERO_CTA.get(lang)
+    if not text:
+        return doc
+    block = ('      <div class="hero-actions">\n'
+             '        <a class="btn btn-ghost" href="services/">%s</a>\n'
+             '      </div>\n') % text
+    marker = '        </ul>\n      </div>\n    </div>\n  </section>\n'
+    if marker not in doc:
+        raise SystemExit("hero marker missing for %s" % page)
+    return doc.replace(marker, '        </ul>\n      </div>\n' + block + '    </div>\n  </section>\n', 1)
+
 def build_home(lang, master):
     page = site_path(lang, "index.html")
     doc = master
@@ -189,6 +213,7 @@ def build_home(lang, master):
     doc = fix_wa_links(doc, lang)
     doc = fix_jsonld(doc, lang, page)
     doc = fix_privacy_links(doc, lang, page)
+    doc = add_hero_cta(doc, lang, page)
     doc = rewrite_paths(doc, page)
     return doc
 
@@ -220,7 +245,14 @@ def build_privacy(lang, master_head):
 <meta property="og:locale" content="%(locale)s">
 <meta name="theme-color" content="#0E1A21">
 <meta name="color-scheme" content="light dark">
+<link rel="icon" href="%(assets)sassets/favicon.ico" sizes="any">
 <link rel="icon" href="%(assets)sassets/favicon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="32x32" href="%(assets)sassets/icon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="%(assets)sassets/icon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="%(assets)sassets/icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="%(assets)sassets/icon-512.png">
+<link rel="apple-touch-icon" sizes="180x180" href="%(assets)sassets/apple-touch-icon.png">
+<link rel="manifest" href="%(assets)sassets/site.webmanifest">
 <link rel="preload" href="%(assets)sassets/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="%(assets)sassets/styles.css">
 <script>
@@ -315,6 +347,17 @@ def build_privacy(lang, master_head):
     )
     return doc % values
 
+# The ten service pages are written by hand, not by this script, so they are
+# listed here: the sitemap must keep them, and rerunning this script must not
+# drop them. Order matches the live sitemap.
+SERVICE_PATHS = [
+    "/services/", "/ar/services/",
+    "/services/quantity-takeoff/", "/services/shop-drawings/",
+    "/services/project-planning/", "/services/contracts-certification/",
+    "/ar/services/quantity-takeoff/", "/ar/services/shop-drawings/",
+    "/ar/services/project-planning/", "/ar/services/contracts-certification/",
+]
+
 def build_sitemap():
     rows = []
     for lang in LANGS:
@@ -331,6 +374,13 @@ def build_sitemap():
     <changefreq>monthly</changefreq>
     <priority>%s</priority>
   </url>""" % (loc, alts, TODAY, "1.0" if kind == "index.html" else "0.4"))
+    for path in SERVICE_PATHS:
+        rows.append("""  <url>
+    <loc>%s</loc>
+    <lastmod>%s</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>""" % (SITE + path.lstrip("/"), TODAY))
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n'
             '        xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
