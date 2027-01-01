@@ -1712,6 +1712,10 @@ html[data-theme="dark"] .contact-mail { border-bottom-color: rgba(232, 130, 90, 
   align-items: center;
 }
 .footer-legal a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+/* WCAG 2.2 AA, 2.5.8: every control gets a 24px hit area, even the small
+   footer and language links, without changing how they look */
+.footer-legal a,
+.link-btn { display: inline-flex; align-items: center; min-height: 24px; }
 .link-btn {
   appearance: none;
   border: 0;
@@ -1726,7 +1730,7 @@ html[data-theme="dark"] .contact-mail { border-bottom-color: rgba(232, 130, 90, 
 .link-btn:hover, .footer-legal a:hover { color: var(--accent); }
 
 /* language switcher renders as links now, so it works without JavaScript */
-a.seg-btn { display: inline-flex; align-items: center; text-decoration: none; }
+a.seg-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 24px; min-width: 24px; text-decoration: none; }
 a.seg-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
 /* ---------- legal pages ---------- */
