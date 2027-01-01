@@ -190,14 +190,10 @@ window.AM_I18N = {
    "I take freelance work": "أعمل أيضًا بشكل مستقل",
    "Individual jobs or a full package. Tap a service and WhatsApp opens with a message asking whether it is available right now.": "مهام منفردة أو حزمة كاملة. اضغط على أي خدمة ليُفتح واتساب برسالة تسأل إن كانت متاحة الآن.",
    "Ask about this service on WhatsApp": "اسأل عن هذه الخدمة على واتساب",
-   "Quantity survey": "حصر الكميات",
-   "Preparing extracts (contractor and owner)": "إعداد المستخلصات (للمقاول والمالك)",
    "Preparing shop drawings and as-built": "إعداد الرسومات التنفيذية ورسومات الوضع التنفيذي",
    "Preparing engineering contracts": "إعداد العقود الهندسية",
    "Cost estimation": "تقدير التكاليف",
-   "Planning of project and follow-up": "تخطيط المشروع ومتابعته",
    "Risk management": "إدارة المخاطر",
-   "Coordination and modelling by Revit": "التنسيق والنمذجة على Revit",
    "Arabic native, English very good": "العربية لغة أم، الإنجليزية جيدة جدًا",
    "I am a technical office engineer at Al Aamaq Libya for Contracting & Real Estate Investment, based in El Mahalla El Kubra, Egypt. I work on live construction projects: shop drawings, quantity take-offs and payment certification, with project controls in Primavera P6 and BIM in Revit behind every number.": "أنا مهندس مكتب فني في الأعماق الليبية للمقاولات والاستثمار العقاري، ومقر عملي في المحلة الكبرى بمصر. أعمل في مشروعات إنشاء قائمة على التنفيذ: الرسومات التنفيذية، وحصر الكميات، واعتماد المستخلصات، مع ضبط المشروعات على Primavera P6 ونمذجة BIM في Revit وراء كل رقم.",
    "Cookie notice": "إشعار ملفات تعريف الارتباط",
@@ -224,7 +220,11 @@ window.AM_I18N = {
    "Got it": "حسنًا",
    "Turn analytics off": "إيقاف التحليلات",
    "Analytics is on. You can turn it off from the footer at any time.": "التحليلات مفعّلة. يمكنك إيقافها من أسفل الصفحة في أي وقت.",
-   "Al Aamaq Libya for Contracting & Real Estate Investment": "الأعماق الليبية للمقاولات والاستثمار العقاري"
+   "Al Aamaq Libya for Contracting & Real Estate Investment": "الأعماق الليبية للمقاولات والاستثمار العقاري",
+   "Preparing payment certificates (contractor and owner)": "إعداد المستخلصات (للمقاول والمالك)",
+   "Project planning and follow-up": "تخطيط المشروع ومتابعته",
+   "Coordination and modelling in Revit": "التنسيق والنمذجة على Revit",
+   "All rights reserved.": "جميع الحقوق محفوظة."
   },
   "es": {
    "Ahmed Medhat | Technical Office Engineer, BIM & Project Controls": "Ahmed Medhat | Ingeniero de oficina técnica en Egipto",
@@ -411,14 +411,10 @@ window.AM_I18N = {
    "I take freelance work": "También trabajo por mi cuenta",
    "Individual jobs or a full package. Tap a service and WhatsApp opens with a message asking whether it is available right now.": "Trabajos puntuales o un paquete completo. Toca un servicio y WhatsApp se abre con un mensaje que pregunta si está disponible ahora mismo.",
    "Ask about this service on WhatsApp": "Preguntar por este servicio en WhatsApp",
-   "Quantity survey": "Mediciones",
-   "Preparing extracts (contractor and owner)": "Preparación de certificaciones (contratista y propiedad)",
    "Preparing shop drawings and as-built": "Preparación de planos de taller y planos de obra ejecutada",
    "Preparing engineering contracts": "Preparación de contratos de ingeniería",
    "Cost estimation": "Estimación de costos",
-   "Planning of project and follow-up": "Planificación y seguimiento de proyecto",
    "Risk management": "Gestión de riesgos",
-   "Coordination and modelling by Revit": "Coordinación y modelado en Revit",
    "Arabic native, English very good": "Árabe nativo, inglés muy bueno",
    "I am a technical office engineer at Al Aamaq Libya for Contracting & Real Estate Investment, based in El Mahalla El Kubra, Egypt. I work on live construction projects: shop drawings, quantity take-offs and payment certification, with project controls in Primavera P6 and BIM in Revit behind every number.": "Soy ingeniero de oficina técnica en Al Aamaq Libya for Contracting & Real Estate Investment, con base en El Mahalla El Kubra, Egipto. Trabajo en obras en ejecución: planos de taller, mediciones y certificación de pagos, con control de proyectos en Primavera P6 y BIM en Revit detrás de cada cifra.",
    "Cookie notice": "Aviso sobre cookies",
@@ -444,7 +440,10 @@ window.AM_I18N = {
    "It keeps your language and theme on your device, and uses Google Analytics and Microsoft Clarity to see which parts of the page people read. You can turn analytics off at any time.": "Guarda en tu dispositivo el idioma y el tema, y usa Google Analytics y Microsoft Clarity para ver qué partes de la página se leen. Puedes desactivar la analítica cuando quieras.",
    "Got it": "Entendido",
    "Turn analytics off": "Desactivar la analítica",
-   "Analytics is on. You can turn it off from the footer at any time.": "La analítica está activada. Puedes desactivarla desde el pie de página cuando quieras."
+   "Analytics is on. You can turn it off from the footer at any time.": "La analítica está activada. Puedes desactivarla desde el pie de página cuando quieras.",
+   "Preparing payment certificates (contractor and owner)": "Preparación de certificaciones (contratista y propiedad)",
+   "Project planning and follow-up": "Planificación y seguimiento de proyecto",
+   "Coordination and modelling in Revit": "Coordinación y modelado en Revit"
   },
   "fr": {
    "Ahmed Medhat | Technical Office Engineer, BIM & Project Controls": "Ahmed Medhat | Ingénieur bureau technique en Égypte",
@@ -633,14 +632,10 @@ window.AM_I18N = {
    "I take freelance work": "Je travaille aussi en indépendant",
    "Individual jobs or a full package. Tap a service and WhatsApp opens with a message asking whether it is available right now.": "Des missions ponctuelles ou un forfait complet. Touchez un service : WhatsApp s'ouvre avec un message qui demande s'il est disponible en ce moment.",
    "Ask about this service on WhatsApp": "Se renseigner sur ce service sur WhatsApp",
-   "Quantity survey": "Métré",
-   "Preparing extracts (contractor and owner)": "Préparation des décomptes (entreprise et maître d'ouvrage)",
    "Preparing shop drawings and as-built": "Préparation des plans d'exécution et des plans de récolement",
    "Preparing engineering contracts": "Préparation des contrats d'ingénierie",
    "Cost estimation": "Estimation des coûts",
-   "Planning of project and follow-up": "Planification et suivi de projet",
    "Risk management": "Gestion des risques",
-   "Coordination and modelling by Revit": "Coordination et modélisation sur Revit",
    "Cost Control": "Contrôle des coûts",
    "Arabic native, English very good": "Arabe langue maternelle, anglais très bon niveau",
    "I am a technical office engineer at Al Aamaq Libya for Contracting & Real Estate Investment, based in El Mahalla El Kubra, Egypt. I work on live construction projects: shop drawings, quantity take-offs and payment certification, with project controls in Primavera P6 and BIM in Revit behind every number.": "Je suis ingénieur de bureau technique chez Al Aamaq Libya for Contracting & Real Estate Investment, basé à El Mahalla El Kubra, en Égypte. Je travaille sur des chantiers en cours : plans d'exécution, métrés et certification des paiements, avec le contrôle de projet sous Primavera P6 et la modélisation BIM sous Revit derrière chaque chiffre.",
@@ -667,7 +662,10 @@ window.AM_I18N = {
    "It keeps your language and theme on your device, and uses Google Analytics and Microsoft Clarity to see which parts of the page people read. You can turn analytics off at any time.": "Il conserve sur votre appareil la langue et le thème, et utilise Google Analytics et Microsoft Clarity pour voir quelles parties de la page sont lues. Vous pouvez désactiver la mesure d'audience à tout moment.",
    "Got it": "Compris",
    "Turn analytics off": "Désactiver la mesure d'audience",
-   "Analytics is on. You can turn it off from the footer at any time.": "La mesure d'audience est active. Vous pouvez la désactiver depuis le pied de page à tout moment."
+   "Analytics is on. You can turn it off from the footer at any time.": "La mesure d'audience est active. Vous pouvez la désactiver depuis le pied de page à tout moment.",
+   "Preparing payment certificates (contractor and owner)": "Préparation des décomptes (entreprise et maître d'ouvrage)",
+   "Project planning and follow-up": "Planification et suivi de projet",
+   "Coordination and modelling in Revit": "Coordination et modélisation sur Revit"
   }
  },
  "attrs": {
