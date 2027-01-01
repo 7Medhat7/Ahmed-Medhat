@@ -1,9 +1,92 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://7medhat7.github.io/Ahmed-Medhat/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7medhat7.github.io/Ahmed-Medhat/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://7medhat7.github.io/Ahmed-Medhat/ar/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://7medhat7.github.io/Ahmed-Medhat/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://7medhat7.github.io/Ahmed-Medhat/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7medhat7.github.io/Ahmed-Medhat/"/>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://7medhat7.github.io/Ahmed-Medhat/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7medhat7.github.io/Ahmed-Medhat/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://7medhat7.github.io/Ahmed-Medhat/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://7medhat7.github.io/Ahmed-Medhat/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://7medhat7.github.io/Ahmed-Medhat/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7medhat7.github.io/Ahmed-Medhat/privacy/"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://7medhat7.github.io/Ahmed-Medhat/ar/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7medhat7.github.io/Ahmed-Medhat/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://7medhat7.github.io/Ahmed-Medhat/ar/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://7medhat7.github.io/Ahmed-Medhat/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://7medhat7.github.io/Ahmed-Medhat/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7medhat7.github.io/Ahmed-Medhat/"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://7medhat7.github.io/Ahmed-Medhat/ar/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7medhat7.github.io/Ahmed-Medhat/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://7medhat7.github.io/Ahmed-Medhat/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://7medhat7.github.io/Ahmed-Medhat/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://7medhat7.github.io/Ahmed-Medhat/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7medhat7.github.io/Ahmed-Medhat/privacy/"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://7medhat7.github.io/Ahmed-Medhat/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7medhat7.github.io/Ahmed-Medhat/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://7medhat7.github.io/Ahmed-Medhat/ar/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://7medhat7.github.io/Ahmed-Medhat/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://7medhat7.github.io/Ahmed-Medhat/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7medhat7.github.io/Ahmed-Medhat/"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://7medhat7.github.io/Ahmed-Medhat/es/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7medhat7.github.io/Ahmed-Medhat/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://7medhat7.github.io/Ahmed-Medhat/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://7medhat7.github.io/Ahmed-Medhat/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://7medhat7.github.io/Ahmed-Medhat/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7medhat7.github.io/Ahmed-Medhat/privacy/"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://7medhat7.github.io/Ahmed-Medhat/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7medhat7.github.io/Ahmed-Medhat/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://7medhat7.github.io/Ahmed-Medhat/ar/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://7medhat7.github.io/Ahmed-Medhat/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://7medhat7.github.io/Ahmed-Medhat/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7medhat7.github.io/Ahmed-Medhat/"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://7medhat7.github.io/Ahmed-Medhat/fr/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://7medhat7.github.io/Ahmed-Medhat/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://7medhat7.github.io/Ahmed-Medhat/ar/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://7medhat7.github.io/Ahmed-Medhat/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://7medhat7.github.io/Ahmed-Medhat/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://7medhat7.github.io/Ahmed-Medhat/privacy/"/>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
   </url>
 </urlset>
