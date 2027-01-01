@@ -111,8 +111,8 @@ def rewrite_paths(doc, page):
 def set_meta(doc, lang, page_kind, page):
     meta = I18N["meta"][lang] if lang != "en" else None
     if page_kind == "home":
-        title = meta["title"] if meta else "Ahmed Medhat (أحمد مدحت) | Technical Office Engineer, BIM &amp; Project Controls"
-        desc = meta["description"] if meta else "Ahmed Medhat (أحمد مدحت) is a technical office engineer in Egypt working on shop drawings, quantity take-offs, payment certification and drawing coordination, with project controls in Primavera P6 and BIM in Revit."
+        title = meta["title"] if meta else "Ahmed Medhat | Technical Office Engineer in Egypt"
+        desc = meta["description"] if meta else "Technical office engineer in El Mahalla El Kubra, Egypt: shop drawings, quantity take-offs, contracts and Primavera P6 planning. CV and freelance work."
     else:
         legal = LEGAL[lang]
         title, desc = legal["title"], legal["desc"]
